@@ -7,7 +7,7 @@
       "name": "카주서버",
       "description": "카주서버 (MC 1.21.1 / Fabric 0.20.1)",
       "icon": "https://raw.githubusercontent.com/ds4pae/kazoo-launcher/main/icon.png",
-      "version": "2026.12.01-0238",
+      "version": "2026.12.01-2245",
       "address": "kazooserver.kro.kr",
       "minecraftVersion": "1.21.1",
       "mainServer": true,
@@ -294,13 +294,13 @@
           }
         },
         {
-          "id": "kazoo.mods:kazoo-core-0.1.0:b2b9719d55@jar",
+          "id": "kazoo.mods:kazoo-core-0.1.0:6a8112e630@jar",
           "name": "kazoo-core-0.1.0",
           "type": "FabricMod",
           "artifact": {
-            "size": 78517370,
-            "MD5": "45dc66d9cb5452c6b4d259817027f110",
-            "url": "https://github.com/ds4pae/kazoo-launcher/releases/download/pack-2026.12.01-0238/kazooworld__kazoo-core-0.1.0.jar"
+            "size": 78517956,
+            "MD5": "83ce45572c68ae63390184baa4fdb267",
+            "url": "https://github.com/ds4pae/kazoo-launcher/releases/download/pack-2026.12.01-2245/kazooworld__kazoo-core-0.1.0.jar"
           }
         },
         {
